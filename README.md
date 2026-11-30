@@ -61,6 +61,7 @@
 - [finance](#finance)
 - [firebase](#firebase)
 - [flask](#flask)
+- [font](#font)
 - [framework](#framework)
 - [game](#game)
 - [generative-ai](#generative-ai)
@@ -152,7 +153,6 @@
 - [shell](#shell)
 - [software](#software)
 - [spring-boot](#spring-boot)
-- [static-site-generator](#static-site-generator)
 - [telegram](#telegram)
 - [telegram-bot](#telegram-bot)
 - [tensorflow](#tensorflow)
@@ -194,7 +194,7 @@
 
 ## ai-agents 
 
-- [browser-use/browser-use](https://github.com/browser-use/browser-use) - Open-source Python library for AI browser agents, plus Browser Use Cloud: stealth browsers and a hosted agent API.
+- [browser-use/browser-use](https://github.com/browser-use/browser-use) - Browser Use: open source browser agent infrastructure
 - [tanaikech/ggsrun](https://github.com/tanaikech/ggsrun) - High-performance Google Drive CLI and Model Context Protocol (MCP) Server for LLM/AI agents. Natively execute Google Apps Script (GAS) under a secure whitelisted runtime sandbox, automate transfers, a
 
 ## algorithm 
@@ -462,6 +462,10 @@
 - [karec/cookiecutter-flask-restful](https://github.com/karec/cookiecutter-flask-restful) - Flask cookiecutter template for builing APIs with flask-restful, including JWT auth, cli, tests, swagger, docker and more
 - [pari08tosh/Inshorts-API](https://github.com/pari08tosh/Inshorts-API) - An Inshorts API which provides news for different categories from the Inshorts Website. Built using Flask and Beautiful Soup.
 
+## font 
+
+- [ahatem/IoskeleyMono](https://github.com/ahatem/IoskeleyMono) - An open programming typeface built on Iosevka. Compact, geometric, and tuned for editors and terminals.
+
 ## framework 
 
 - [gofr-dev/gofr](https://github.com/gofr-dev/gofr) - An opinionated GoLang framework for accelerated microservice development. Built in support for databases and observability.
@@ -669,7 +673,7 @@
 
 - [adithya-s-k/FineEnvs](https://github.com/adithya-s-k/FineEnvs) - FineEnvs — RL Environments 101: building and scaling RL environments in the age of LLMs
 - [manthanguptaa/real-world-llm-apps](https://github.com/manthanguptaa/real-world-llm-apps) - curated collection of real world applications that use LLMs
-- [browser-use/browser-use](https://github.com/browser-use/browser-use) - Open-source Python library for AI browser agents, plus Browser Use Cloud: stealth browsers and a hosted agent API.
+- [browser-use/browser-use](https://github.com/browser-use/browser-use) - Browser Use: open source browser agent infrastructure
 - [ollama/ollama](https://github.com/ollama/ollama) - Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
 - [emrgnt-cmplxty/automata](https://github.com/emrgnt-cmplxty/automata) - Automata: A self-coding agent
 - [tanaikech/ggsrun](https://github.com/tanaikech/ggsrun) - High-performance Google Drive CLI and Model Context Protocol (MCP) Server for LLM/AI agents. Natively execute Google Apps Script (GAS) under a secure whitelisted runtime sandbox, automate transfers, a
@@ -703,7 +707,7 @@
 
 ## mcp 
 
-- [browser-use/browser-use](https://github.com/browser-use/browser-use) - Open-source Python library for AI browser agents, plus Browser Use Cloud: stealth browsers and a hosted agent API.
+- [browser-use/browser-use](https://github.com/browser-use/browser-use) - Browser Use: open source browser agent infrastructure
 - [tanaikech/ggsrun](https://github.com/tanaikech/ggsrun) - High-performance Google Drive CLI and Model Context Protocol (MCP) Server for LLM/AI agents. Natively execute Google Apps Script (GAS) under a secure whitelisted runtime sandbox, automate transfers, a
 
 ## mcp-server 
@@ -819,6 +823,7 @@
 
 ## others 
 
+- [Kevin-Liu-01/Katagami](https://github.com/Kevin-Liu-01/Katagami) - Katagami is a free, open-source type family in five member fonts (Sans, Round, Text, Serif, Mono), set for 234 languages. Aa⁠ Ω Ж ⁠Ա ⁠ა ⁠א ⁠ሀ ⁠ع अ⁠ অ⁠ த あ ⁠한 型紙
 - [ozarkgarage/AndroidNavAutomator](https://github.com/ozarkgarage/AndroidNavAutomator) - Turns the screen on and loads navigation app when power is connected
 - [wuzhouhui/misc2](https://github.com/wuzhouhui/misc2) - 
 - [younes-makhchan/ESP32_Video_Display](https://github.com/younes-makhchan/ESP32_Video_Display) - Play any black and white video on ESP32 with SSD1306 OLED display.
@@ -980,7 +985,7 @@
 
 - [saraswatayu/swoop](https://github.com/saraswatayu/swoop) - Search Google Flights programmatically. Real prices, typed results, no API key.
 - [manthanguptaa/real-world-llm-apps](https://github.com/manthanguptaa/real-world-llm-apps) - curated collection of real world applications that use LLMs
-- [browser-use/browser-use](https://github.com/browser-use/browser-use) - Open-source Python library for AI browser agents, plus Browser Use Cloud: stealth browsers and a hosted agent API.
+- [browser-use/browser-use](https://github.com/browser-use/browser-use) - Browser Use: open source browser agent infrastructure
 - [gitpack-ai/gitpack-ai](https://github.com/gitpack-ai/gitpack-ai) - Automate Pull Request Reviews with AI 🪄
 - [roboflow/supervision](https://github.com/roboflow/supervision) - We write your reusable computer vision tools. 💜
 - [cookiecutter/cookiecutter-django](https://github.com/cookiecutter/cookiecutter-django) - Cookiecutter Django is a framework for jumpstarting production-ready Django projects quickly.
@@ -1098,11 +1103,6 @@
 ## spring-boot 
 
 - [souvikdasdev/employee-management-system](https://github.com/souvikdasdev/employee-management-system) - Robust Employee Management web application developed using Spring Boot offers CRUD functionalities, authentication, role-based access control, and a minimal yet user-friendly interface for managing em
-
-## static-site-generator 
-
-- [Speyll/anemone](https://github.com/Speyll/anemone) - A Zola theme embracing minimalism, focusing on clean CSS while steering clear of resource-heavy JavaScript. Immerse yourself in a seamless user experience, powered by lightning-fast load times. ⚡
-- [jackyzha0/quartz](https://github.com/jackyzha0/quartz) - 🌱 a fast, batteries-included static-site generator that transforms Markdown content into fully functional websites
 
 ## telegram 
 
