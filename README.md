@@ -83,12 +83,14 @@
 - [https](#https)
 - [image-processing](#image-processing)
 - [instagram](#instagram)
+- [ios](#ios)
 - [iot](#iot)
 - [java](#java)
 - [javascript](#javascript)
 - [jekyll](#jekyll)
 - [jenkins](#jenkins)
 - [json](#json)
+- [kotlin](#kotlin)
 - [kubernetes](#kubernetes)
 - [language](#language)
 - [learning](#learning)
@@ -153,6 +155,8 @@
 - [shell](#shell)
 - [software](#software)
 - [spring-boot](#spring-boot)
+- [swift](#swift)
+- [swiftui](#swiftui)
 - [telegram](#telegram)
 - [telegram-bot](#telegram-bot)
 - [tensorflow](#tensorflow)
@@ -207,6 +211,7 @@
 
 ## android 
 
+- [kageroumado/piru](https://github.com/kageroumado/piru) - Dose journal for iPhone, Apple Watch, Android and Mac, with pharmacokinetic timelines, interaction warnings and an offline substance library
 - [termux/termux-app](https://github.com/termux/termux-app) - Termux - a terminal emulator application for Android OS extendible by variety of packages.
 - [NitishGadangi/Privacy-Indicator-App](https://github.com/NitishGadangi/Privacy-Indicator-App) - 🔔 Get the famous "Recording Indicators" feature of iOS14 to android. Get notified every time a third-party app or a service uses camera or microphone.
 - [ayamdobhal/reddit-cli](https://github.com/ayamdobhal/reddit-cli) - [DEPRECATED]A python script to browse reddit from the command line.
@@ -604,6 +609,10 @@
 - [ping/instagram_private_api](https://github.com/ping/instagram_private_api) - A Python library to access Instagram's private API.
 - [haxzie/instagram-live-streamer](https://github.com/haxzie/instagram-live-streamer) - [Unofficial] Broadcast to Instagram Live from your Windows/Mac/Linux
 
+## ios 
+
+- [kageroumado/piru](https://github.com/kageroumado/piru) - Dose journal for iPhone, Apple Watch, Android and Mac, with pharmacokinetic timelines, interaction warnings and an offline substance library
+
 ## iot 
 
 - [uditkarode/wikari](https://github.com/uditkarode/wikari) - 💡 A NodeJS TS library to control Philips WiZ bulbs.
@@ -635,6 +644,10 @@
 
 - [alfaarghya/alfa-leetcode-api](https://github.com/alfaarghya/alfa-leetcode-api) - It's a custom leetcode api. This API provides endpoints to retrieve details about a user's profile, badges, solved questions, contest details, contest history, submissions, calendar and and also daily
 - [epicX67/indian_places](https://github.com/epicX67/indian_places) - A npm package to get all the recognized places of india including pincode
+
+## kotlin 
+
+- [kageroumado/piru](https://github.com/kageroumado/piru) - Dose journal for iPhone, Apple Watch, Android and Mac, with pharmacokinetic timelines, interaction warnings and an offline substance library
 
 ## kubernetes 
 
@@ -692,6 +705,7 @@
 
 ## macos 
 
+- [kageroumado/piru](https://github.com/kageroumado/piru) - Dose journal for iPhone, Apple Watch, Android and Mac, with pharmacokinetic timelines, interaction warnings and an offline substance library
 - [vercel/hyper](https://github.com/vercel/hyper) - A terminal built on web technologies
 - [Swordfish90/cool-retro-term](https://github.com/Swordfish90/cool-retro-term) - A good looking terminal emulator which mimics the old cathode display...
 - [hoffstadt/DearPyGui](https://github.com/hoffstadt/DearPyGui) - Dear PyGui: A fast and powerful Graphical User Interface Toolkit for Python with minimal dependencies
@@ -1103,6 +1117,14 @@
 ## spring-boot 
 
 - [souvikdasdev/employee-management-system](https://github.com/souvikdasdev/employee-management-system) - Robust Employee Management web application developed using Spring Boot offers CRUD functionalities, authentication, role-based access control, and a minimal yet user-friendly interface for managing em
+
+## swift 
+
+- [kageroumado/piru](https://github.com/kageroumado/piru) - Dose journal for iPhone, Apple Watch, Android and Mac, with pharmacokinetic timelines, interaction warnings and an offline substance library
+
+## swiftui 
+
+- [kageroumado/piru](https://github.com/kageroumado/piru) - Dose journal for iPhone, Apple Watch, Android and Mac, with pharmacokinetic timelines, interaction warnings and an offline substance library
 
 ## telegram 
 
