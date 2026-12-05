@@ -838,6 +838,7 @@
 
 ## others 
 
+- [jace/minirack](https://github.com/jace/minirack) - 10" Minirack components
 - [Kevin-Liu-01/Katagami](https://github.com/Kevin-Liu-01/Katagami) - Katagami is a free, open-source type family in five member fonts (Sans, Round, Text, Serif, Mono), set for 234 languages. Aa⁠ Ω Ж ⁠Ա ⁠ა ⁠א ⁠ሀ ⁠ع अ⁠ অ⁠ த あ ⁠한 型紙
 - [ozarkgarage/AndroidNavAutomator](https://github.com/ozarkgarage/AndroidNavAutomator) - Turns the screen on and loads navigation app when power is connected
 - [wuzhouhui/misc2](https://github.com/wuzhouhui/misc2) - 
