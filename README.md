@@ -180,7 +180,7 @@
 ## agent 
 
 - [Araon/Meido](https://github.com/Araon/Meido) - Telegram Bot to search and download anime
-- [botpress/botpress](https://github.com/botpress/botpress) - The open-source hub to build & deploy GPT/LLM Agents ⚡️
+- [botpress/botpress](https://github.com/botpress/botpress) - Botpress is the AI agent platform for customer support. This repo holds the integrations, SDK, CLI and plugins.
 
 ## agents 
 
@@ -195,12 +195,13 @@
 - [qodo-ai/qodo-cover](https://github.com/qodo-ai/qodo-cover) - Qodo-Cover: An AI-Powered Tool for Automated Test Generation and Code Coverage Enhancement! 💻🤖🧪🐞
 - [arthureberledev/qriginals](https://github.com/arthureberledev/qriginals) - Qriginals is a platform for creating and sharing QR code designs. See what others have used as prompt and parameters and use it to create your own unique art!
 - [emrgnt-cmplxty/automata](https://github.com/emrgnt-cmplxty/automata) - Automata: A self-coding agent
-- [botpress/botpress](https://github.com/botpress/botpress) - The open-source hub to build & deploy GPT/LLM Agents ⚡️
+- [botpress/botpress](https://github.com/botpress/botpress) - Botpress is the AI agent platform for customer support. This repo holds the integrations, SDK, CLI and plugins.
 
 ## ai-agents 
 
 - [browser-use/browser-use](https://github.com/browser-use/browser-use) - Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.
 - [tanaikech/ggsrun](https://github.com/tanaikech/ggsrun) - High-performance Google Drive CLI and Model Context Protocol (MCP) Server for LLM/AI agents. Natively execute Google Apps Script (GAS) under a secure whitelisted runtime sandbox, automate transfers, a
+- [botpress/botpress](https://github.com/botpress/botpress) - Botpress is the AI agent platform for customer support. This repo holds the integrations, SDK, CLI and plugins.
 
 ## algorithm 
 
@@ -286,13 +287,12 @@
 
 ## chatbot 
 
-- [botpress/botpress](https://github.com/botpress/botpress) - The open-source hub to build & deploy GPT/LLM Agents ⚡️
 - [python-telegram-bot/python-telegram-bot](https://github.com/python-telegram-bot/python-telegram-bot) - We have made you a wrapper you can't refuse
 
 ## chatgpt 
 
 - [kyegomez/tree-of-thoughts](https://github.com/kyegomez/tree-of-thoughts) - Plug in and Play Implementation of Tree of Thoughts: Deliberate Problem Solving with Large Language Models that Elevates Model Reasoning by atleast 70%
-- [botpress/botpress](https://github.com/botpress/botpress) - The open-source hub to build & deploy GPT/LLM Agents ⚡️
+- [botpress/botpress](https://github.com/botpress/botpress) - Botpress is the AI agent platform for customer support. This repo holds the integrations, SDK, CLI and plugins.
 
 ## chrome-extension 
 
@@ -691,7 +691,7 @@
 - [ollama/ollama](https://github.com/ollama/ollama) - Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
 - [emrgnt-cmplxty/automata](https://github.com/emrgnt-cmplxty/automata) - Automata: A self-coding agent
 - [tanaikech/ggsrun](https://github.com/tanaikech/ggsrun) - High-performance Google Drive CLI and Model Context Protocol (MCP) Server for LLM/AI agents. Natively execute Google Apps Script (GAS) under a secure whitelisted runtime sandbox, automate transfers, a
-- [botpress/botpress](https://github.com/botpress/botpress) - The open-source hub to build & deploy GPT/LLM Agents ⚡️
+- [botpress/botpress](https://github.com/botpress/botpress) - Botpress is the AI agent platform for customer support. This repo holds the integrations, SDK, CLI and plugins.
 
 ## low-code 
 
@@ -765,7 +765,6 @@
 ## nlp 
 
 - [jfilter/clean-text](https://github.com/jfilter/clean-text) - 🧹 Python package for text cleaning
-- [botpress/botpress](https://github.com/botpress/botpress) - The open-source hub to build & deploy GPT/LLM Agents ⚡️
 
 ## node 
 
@@ -826,7 +825,7 @@
 
 - [souvikdasdev/movies-gpt-backend](https://github.com/souvikdasdev/movies-gpt-backend) - MoviesGPT’s REST API authenticates users, fetches movie data from various sources, and delivers only the essential data to the frontend.
 - [emrgnt-cmplxty/automata](https://github.com/emrgnt-cmplxty/automata) - Automata: A self-coding agent
-- [botpress/botpress](https://github.com/botpress/botpress) - The open-source hub to build & deploy GPT/LLM Agents ⚡️
+- [botpress/botpress](https://github.com/botpress/botpress) - Botpress is the AI agent platform for customer support. This repo holds the integrations, SDK, CLI and plugins.
 
 ## operating-system 
 
